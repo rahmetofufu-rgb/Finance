@@ -107,13 +107,8 @@ plotly
 Install with:
 
 pip install pandas numpy scikit-learn matplotlib plotly
-💡 Notes
-Make sure data/expenses.csv exists before adding expenses.
-Empty data will show warnings in charts and predictions.
 
 
 
----
 
-If you want, I can reformat this README to include badges (like Python version, license, build status) or tailor it to a **professional project portfolio** style.
-::contentReference[oaicite:1]{index=1}
+
